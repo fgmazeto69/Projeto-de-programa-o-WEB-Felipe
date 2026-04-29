@@ -1,98 +1,220 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Layouts modernos | Dropbox, Figma, GitHub</title>
-  <link rel="stylesheet" href="STYLE.CSS">
+  <title>Layouts Flex e Grid</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <div class="layout">
-    <div class="layout-title">📁 Layout 1 – Tela dividida (Dropbox style)</div>
-    <div class="split-container">
-      <div class="split-left">
-        <div class="text-block">
-          <h3>Tudo o que sua empresa precisa para trabalhar com eficiência, em um só lugar</h3>
-          <p>Colabore continuamente e entregue o trabalho com mais rapidez usando o Dropbox. Armazene seu conteúdo com segurança, edite PDFs, compartilhe vídeos, assine documentos e revise as ações da equipe, tudo isso sem sair do Dropbox.</p>
-        </div>
-        <div class="text-block">
-          <p>✅ Precisa de um plano feito sob medida para você? Veja nossos planos para pessoas físicas.</p>
-        </div>
-        <div>
-          <span class="btn-slot">▶ Comece sua versão de avaliação gratuita do Teams</span>
-          <span class="btn-slot">🛒 ou compre agora →</span>
-        </div>
-      </div>
-      <div class="split-right">
-        <img src="https://picsum.photos/id/1/500/400" alt="colaboração em equipe">
-      </div>
+  <!-- ===== LAYOUT 1 - DROPBOX ===== -->
+
+  <div class="layout layout-1">
+    <div class="layout-label">Layout 1 - Tela dividida</div>
+    <div class="split">
+
+```
+  <div class="esquerda">
+    <h3>Tudo o que sua empresa precisa para trabalhar com eficiência</h3>
+    <p>Colabore com sua equipe, armazene arquivos e compartilhe conteúdos com segurança.</p>
+    <p>Uma solução simples e completa para o seu dia a dia.</p>
+
+    <div>
+      <span class="botao-slot">Começar gratuitamente</span>
+      <span class="botao-slot">Saiba mais</span>
     </div>
   </div>
 
-  <div class="layout">
-    <div class="layout-title">🎨 Layout 2 – Assimétrico (Figma style)</div>
-    <div class="assimetrico-container">
-      <div class="assim-header">
-        <div class="data-slot">📅 23/04/2026, 08:07</div>
-        <div class="nav-slot">
-          <span class="nav-item">Produtos</span>
-          <span class="nav-item">Soluções</span>
-          <span class="nav-item">Comunidade</span>
-          <span class="nav-item">Recursos</span>
-          <span class="nav-item">Preços</span>
-        </div>
-      </div>
-      <div class="assim-main">
-        <div class="assim-sidebar">
-          <img src="https://picsum.photos/id/96/400/300" alt="design colaborativo">
-        </div>
-        <div class="assim-content">
-          <div class="content-title">
-            <h2>Figma Design</h2>
-          </div>
-          <div class="content-text">
-            O Figma é uma ferramenta de design poderosa e colaborativa para equipes. Explore ideias e obtenha feedback, crie protótipos realistas e otimize o desenvolvimento de produtos com design systems. O Figma Design está incluído no acesso Full em todos os planos.
-          </div>
-          <div class="button-group">
-            <span class="button-slot">🚀 Comece agora</span>
-            <span class="button-slot">💬 Fale com a equipe de vendas</span>
-          </div>
-        </div>
-      </div>
+  <div class="direita">
+    <img src="https://picsum.photos/500/350" style="max-width:100%; border-radius:10px;">
+  </div>
+
+</div>
+```
+
+  </div>
+
+  <!-- ===== LAYOUT 2 - FIGMA ===== -->
+
+  <div class="layout layout-2">
+    <div class="layout-label">Layout 2 - Assimétrico</div>
+    <div class="conteudo">
+
+```
+  <div class="topo">
+    <div>26/04/2026</div>
+    <div>
+      <span class="nav-item">Produtos</span>
+      <span class="nav-item">Soluções</span>
+      <span class="nav-item">Preços</span>
     </div>
   </div>
 
-  <div class="layout">
-    <div class="layout-title">🐙 Layout 3 – Tela cheia (GitHub moderno)</div>
-    <div class="fullscreen-layout">
-      <div class="full-header">
-        <div class="logo-slot">GitHub</div>
-        <div class="auth-links">
-          <span class="auth-slot">Entrar</span>
-          <span class="auth-slot">Criar uma conta</span>
-        </div>
+  <div class="principal">
+
+    <div class="sidebar">
+      <img src="https://picsum.photos/350/250" style="width:100%; border-radius:10px;">
+    </div>
+
+    <div class="conteudo-principal">
+      <h2>Figma Design</h2>
+      <div class="texto-slot">
+        Ferramenta colaborativa para criar interfaces, protótipos e sistemas de design.
       </div>
-      <div class="full-main">
-        <div class="hero-slot">
-          <div class="hero-title">
-            <h1>O futuro do desenvolvimento de software acontece em conjunto</h1>
-          </div>
-          <div class="hero-sub">
-            <p>As ferramentas e as tendências evoluem, mas a colaboração permanece. Com o GitHub, desenvolvedores, agentes e código se unem em uma única plataforma.</p>
-          </div>
-          <div class="input-group">
-            <div class="input-slot">Digite seu e-mail</div>
-            <div class="btn-slot-full">Cadastrar-se no GitHub</div>
-          </div>
-          <div class="btn-slot-full" style="background: #2b9348; margin-top: 0.5rem;">✨ Experimente o GitHub Copilot Free</div>
-        </div>
+
+      <div style="margin-top:15px;">
+        <span class="botao">Começar agora</span>
+        <span class="botao" style="background:#eee; color:#000;">Falar com vendas</span>
       </div>
+    </div>
+
+  </div>
+
+</div>
+```
+
+  </div>
+
+  <!-- ===== LAYOUT 3 - GITHUB ===== -->
+
+  <div class="layout layout-3">
+    <div class="layout-label">Layout 3 - Tela cheia</div>
+
+```
+<div class="full">
+  <header>
+    <div>DevHub</div>
+    <div>
+      <span>Entrar</span>
+      <span style="margin-left:10px;">Criar conta</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>O futuro do desenvolvimento acontece em conjunto</h1>
+      <p>Colabore com desenvolvedores e crie soluções de forma integrada.</p>
+
+      <div class="input-group">
+        <span class="input-slot">Digite seu e-mail</span>
+        <span class="btn-slot">Cadastrar</span>
+      </div>
+
+      <div class="btn-slot" style="margin-top:10px;">Testar gratuitamente</div>
+    </div>
+  </main>
+</div>
+```
+
+  </div>
+
+  <!-- ===== LAYOUT 4 - NETFLIX ===== -->
+
+  <div class="layout layout-4">
+    <div class="layout-label">Layout 4 - Cards</div>
+    <div class="conteudo">
+
+```
+  <h3>Em alta</h3>
+
+  <div class="cards-grid">
+    <div class="card-emalta"><div class="numero">1</div></div>
+    <div class="card-emalta"><div class="numero">2</div></div>
+    <div class="card-emalta"><div class="numero">3</div></div>
+    <div class="card-emalta"><div class="numero">4</div></div>
+    <div class="card-emalta"><div class="numero">5</div></div>
+  </div>
+
+  <h3 style="margin-top:30px;">Mais motivos</h3>
+
+  <div class="cards-grid">
+    <div class="card-motivo">Assista na TV</div>
+    <div class="card-motivo">Baixe conteúdos</div>
+    <div class="card-motivo">Veja onde quiser</div>
+  </div>
+
+</div>
+```
+
+  </div>
+
+  <!-- ===== LAYOUT 5 - G1 ===== -->
+
+  <div class="layout layout-5">
+    <div class="layout-label">Layout 5 - Notícias</div>
+    <div class="conteudo">
+
+```
+  <div class="card-noticia">
+    <img src="https://picsum.photos/200/120">
+    <div>
+      <div class="categoria">futebol</div>
+      <div class="titulo">Jogador se afasta por questões médicas</div>
+      <div class="descricao">Equipe confirma ausência nas próximas partidas.</div>
+      <div class="tempo">Há 10 minutos</div>
     </div>
   </div>
 
-  <footer>
-    ✅ Estrutura visual moderna com display: flex | Bordas/backgrounds evidenciam os slots | Fiel aos layouts propostos
-  </footer>
+  <div class="card-noticia">
+    <img src="https://picsum.photos/201/120">
+    <div>
+      <div class="categoria">esporte</div>
+      <div class="titulo">Time prepara mudanças para próximo jogo</div>
+      <div class="descricao">Treinador testa nova formação.</div>
+      <div class="tempo">Há 20 minutos</div>
+    </div>
+  </div>
+
+  <div class="card-noticia">
+    <img src="https://picsum.photos/202/120">
+    <div>
+      <div class="categoria">futebol</div>
+      <div class="titulo">Veterano bate recorde histórico</div>
+      <div class="descricao">Atleta se destaca pela longevidade.</div>
+      <div class="tempo">Há 30 minutos</div>
+    </div>
+  </div>
+
+</div>
+```
+
+  </div>
+
+  <!-- ===== LAYOUT 6 - DRIBBBLE ===== -->
+
+  <div class="layout layout-6">
+    <div class="layout-label">Layout 6 - Grid</div>
+    <div class="conteudo">
+
+```
+  <div class="grade-cards">
+    <div class="card-design">
+      <div class="card-img"></div>
+      <div class="card-titulo">Projeto A</div>
+    </div>
+
+    <div class="card-design">
+      <div class="card-img"></div>
+      <div class="card-titulo">Projeto B</div>
+    </div>
+
+    <div class="card-design">
+      <div class="card-img"></div>
+      <div class="card-titulo">Projeto C</div>
+    </div>
+
+    <div class="card-design">
+      <div class="card-img"></div>
+      <div class="card-titulo">Projeto D</div>
+    </div>
+  </div>
+
+</div>
+```
+
+  </div>
+
 </body>
 </html>
